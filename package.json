@@ -1,0 +1,33 @@
+{
+  "name": "paper-station",
+  "version": "1.5.0",
+  "private": true,
+  "description": "砚台 · 本地论文辅助工作台 — 10 阶段闭环论文写作流程",
+  "type": "module",
+  "bin": {
+    "paper": "bin/paper.mjs"
+  },
+  "scripts": {
+    "dev": "concurrently -n api,web -c cyan,magenta \"node server/index.mjs\" \"vite\"",
+    "build": "vite build",
+    "start": "node server/index.mjs",
+    "preview": "node server/index.mjs",
+    "cli": "node bin/paper.mjs",
+    "serve": "node server/index.mjs"
+  },
+  "dependencies": {
+    "docx": "^9.0.2",
+    "express": "^4.19.2",
+    "lucide-vue-next": "^0.451.0",
+    "mammoth": "^1.8.0",
+    "pdfjs-dist": "^4.7.76",
+    "pinia": "^2.2.4",
+    "vue": "^3.5.12",
+    "vue-router": "^4.4.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.1.4",
+    "concurrently": "^9.0.1",
+    "vite": "^5.4.9"
+  }
+}

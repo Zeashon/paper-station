@@ -1,0 +1,41 @@
+# ---- Dependencies ----
+node_modules/
+.pnp
+.pnp.js
+
+# ---- Build output ----
+web/dist/
+dist/
+
+# ---- Local data (personal paper projects + API keys) ----
+# The app recreates this directory automatically on first run.
+# See PAPER_STATION_DATA in README if you want it elsewhere.
+data/
+
+# ---- Temporary files & logs ----
+.temp/
+tmp/
+logs/
+*.log
+*.tsv
+
+# ---- Environment / secrets ----
+.env
+.env.*
+!.env.example
+
+# ---- Python (scripts/render_figure.py) ----
+__pycache__/
+*.py[cod]
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ---- WorkBuddy session data ----
+.workbuddy/
